@@ -18,7 +18,33 @@ Class contains:
 2.Constructors to create objects
 3.methods, e.g., getters, setters
 
+Getters and Setters:
+Set a name or number etc. create new People in database like:
+
+Person p = new Person() ;
+p.setName("Fred");
+p.getName("fred");
+p.setMaximumBooks(10);	
+p.getMaximumBooks()
+
 Members = Fields and methods of a class
 
+Eclipse Scrapbooks:
+Allows me to run snippets of Java code and see the results.
 
+Command "inspect" is for expressions
+Command "Execute" is for statements
+
+The scrapbook page is NOT inside my package so I need to IMPORT:
+1.
+
+
+SIMPLE COMMAND OUTPUT:
+*  System.out.println("hello World") ;  *
+
+UNIT Testing:
+*Automated testing of all methods
+*Very valuable when making changes to the code
+*Key element of agile software development
+*unit testing supports built-in eclipse
 
